@@ -1,0 +1,74 @@
+{
+  "name": "dsh-roundtable-lite",
+  "version": "0.4.4",
+  "description": "多模型圆桌（轻量版）：给 DeepSeek Harness 加一个让多个模型同屏互相讨论的面板（Markdown / 图片多模态 / 文件附件 / 工作区文件 / 工具调用/受控跑代码与共享证据池 / 导出与用量统计）",
+  "type": "module",
+  "license": "MIT",
+  "author": "dsh-roundtable-lite contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/An-Invincible-Summer/dsh-roundtable-lite.git"
+  },
+  "homepage": "https://github.com/An-Invincible-Summer/dsh-roundtable-lite#readme",
+  "bugs": {
+    "url": "https://github.com/An-Invincible-Summer/dsh-roundtable-lite/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "multi-model",
+    "roundtable",
+    "lite",
+    "agent",
+    "llm",
+    "multimodal",
+    "markdown",
+    "file-attachment",
+    "tool-calling",
+    "web-search"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "docs",
+    "cordis.patch.yml",
+    "dev.patch.yml.example",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:ui": "node test/client.ui.mjs",
+    "test:all": "npm test && npm run test:ui"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

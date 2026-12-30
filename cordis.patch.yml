@@ -1,0 +1,5 @@
+# dsh-roundtable-lite 的 bundle patch。
+# 通过 `dsh plugin --profile web add <本目录>` 安装时会自动读取本文件，把插件行插入组合。
+- insert:
+    - id: roundtable-lite
+      name: dsh-roundtable-lite

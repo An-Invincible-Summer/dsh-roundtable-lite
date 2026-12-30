@@ -1,0 +1,6 @@
+# 本地开发 / 不想安装时：直接把插件挂到一次性的 dsh 启动上：
+#   dsh web --patch ./dev.patch.yml
+# 用法：先复制本文件为 dev.patch.yml，把下面的绝对路径改成你电脑上本目录 lib/index.js 的真实路径。
+- insert:
+    - id: roundtable-lite
+      name: /绝对路径/dsh-roundtable-lite/lib/index.js
