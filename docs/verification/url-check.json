@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://aqicn.org/city/hefei/cn/",
+    "status": 200,
+    "bytes": 226748,
+    "title": "合肥空气污染：实时PM2.5空气质量指数（AQI）"
+  },
+  {
+    "url": "https://www.weather.com.cn/html/weather/101220101.shtml",
+    "status": 403,
+    "bytes": 0,
+    "title": "ERR: Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "url": "https://www.nmc.cn/publish/forecast/AAH/hefei.html",
+    "status": 200,
+    "bytes": 75343,
+    "title": "合肥-天气预报"
+  },
+  {
+    "url": "https://weather.com/zh-SG/cn/anhui/city/hefei/today",
+    "status": 200,
+    "bytes": 338921,
+    "title": "合肥市, 安徽省, 中华人民共和国天气预报和情况 - The Weather Channel | Weather.com"
+  },
+  {
+    "url": "https://news.qq.com/rain/a/20261229A0437Y00",
+    "status": 200,
+    "bytes": 91904,
+    "title": "合肥12月31日最低温跌至-4℃，近三天温差达12℃且伴有中度污染_腾讯新闻"
+  }
+]
